@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jadwal, Kisi-Kisi & Materi Ulangan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- HALAMAN JADWAL & DAFTAR PELAJARAN -->
+    <section id="view-jadwal">
+      <header class="header">
+        <span class="badge">Jadwal MiAngguan</span>
+        <h1>Jadwal & Kisi-Kisi Ulangan</h1>
+        <p class="subtitle">Pilih hari, lalu klik salah satu mata pelajaran untuk masuk ke halaman kisi-kisi & materinya.</p>
+      </header>
+
+      <!-- Tombol Hari -->
+      <nav class="day-tabs" id="day-tabs">
+        <button class="tab-btn active" data-day="senin">Senin</button>
+        <button class="tab-btn" data-day="selasa">Selasa</button>
+        <button class="tab-btn" data-day="rabu">Rabu</button>
+        <button class="tab-btn" data-day="kamis">Kamis</button>
+        <button class="tab-btn" data-day="jumat">Jumat</button>
+      </nav>
+
+      <div class="day-header">
+        <h2 id="day-title">Jadwal Hari Senin</h2>
+        <span class="pill-count">3 Mata Pelajaran</span>
+      </div>
+
+      <!-- Pelajaran -->
+      <main class="subject-grid" id="subject-container"></main>
+    </section>
+
+    <!-- kisi-kisi & materi -->
+    <section id="view-detail" class="hidden">
+      <div class="detail-topbar">
+        <button class="back-btn" id="back-btn">← Kembali ke Jadwal</button>
+        <span class="time-badge" id="detail-jam">⏰ 07.30 - 09.00</span>
+      </div>
+
+      <header class="detail-header">
+        <span class="badge" id="detail-hari">Senin</span>
+        <h2 id="detail-mapel">Nama Mata Pelajaran</h2>
+      </header>
+
+      <div class="detail-sections">
+        <!-- Blok Kisi-Kisi -->
+        <div class="panel">
+          <h3>📋 Kisi-Kisi Ulangan</h3>
+          <div id="detail-kisi"></div>
+        </div>
+
+        <!-- Blok Materi -->
+        <div class="panel">
+          <h3>📚 Materi Pelajaran</h3>
+          <div id="detail-materi"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
